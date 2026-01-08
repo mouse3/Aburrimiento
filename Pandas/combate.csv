@@ -1,0 +1,101 @@
+ID_Registro,Jugador,ID_Hechizo,Nombre_Hechizo,Turno_Combate,Objetivo_Tipo
+1,Aeliana,1,Bola de Fuego,1,Enemigo
+2,Kael,3,Escudo de Tierra,1,Aliado
+3,Thorne,21,Aspas de Viento,1,Enemigo
+4,Zephyr,22,Curacion Ligera,1,Aliado
+5,Seraphina,2,Rayo Helado,1,Enemigo
+6,Aeliana,1,Bola de Fuego,2,Enemigo
+7,Kael,49,Puño de Roca,2,Enemigo
+8,Thorne,4,Rafaga de Viento,2,Enemigos en area
+9,Zephyr,39,Creacion de Agua,2,Caster
+10,Seraphina,44,Niebla de Hielo,2,Area
+11,Aeliana,41,Chispas,3,Enemigo
+12,Kael,26,Semilla Explosiva,3,Enemigo
+13,Thorne,65,Desorientar,3,Enemigo
+14,Zephyr,56,Torrente,3,Enemigo
+15,Seraphina,6,Pico de Hielo,3,Enemigo
+16,Aeliana,5,Llamas Curativas,4,Aliado
+17,Kael,7,Piel de Roca,4,Caster
+18,Thorne,24,Campo Estatico,4,Area
+19,Zephyr,31,Aguacero,4,Area
+20,Seraphina,34,Armadura de Hielo,4,Aliado
+21,Aeliana,46,Pared de Fuego,5,Zona
+22,Kael,11,Muro de Piedra,5,Zona
+23,Thorne,8,Tornado Menor,5,Enemigo
+24,Zephyr,42,Gotas Acidas,5,Enemigo
+25,Seraphina,38,Maldicion de Frio,5,Enemigo
+26,Aeliana,1,Bola de Fuego,6,Enemigo
+27,Kael,23,Roca Ardiente,6,Enemigo
+28,Thorne,48,Acelerar,6,Aliado
+29,Zephyr,27,Niebla Protectora,6,Area
+30,Seraphina,62,Lanza de Hielo,6,Enemigo
+31,Aeliana,33,Lava Liquida,7,Area
+32,Kael,57,Enraizar,7,Enemigo
+33,Thorne,40,Burbuja de Aire,7,Aliado
+34,Zephyr,60,Regeneracion,7,Aliado
+35,Seraphina,71,Ola de Frio,7,Area en cono
+36,Aeliana,64,Esfera de Fuego,8,Enemigo
+37,Kael,70,Pisar Fuerte,8,Area
+38,Thorne,94,Prisa,8,Caster
+39,Zephyr,63,Explosion de Agua,8,Area
+40,Seraphina,29,Prision de Hielo,8,Enemigo
+41,Aeliana,9,Infierno,9,Area
+42,Kael,82,Estallido de Rocas,9,Enemigo
+43,Thorne,54,Invocar Elemental de Aire,9,Zona
+44,Zephyr,96,Sanar Heridas,9,Aliado
+45,Seraphina,14,Tormenta de Nieve,9,Area
+46,Aeliana,13,Explosion Solar,10,Area
+47,Kael,61,Rocada,10,Enemigo
+48,Thorne,74,Tormenta de Rayos,10,Area
+49,Zephyr,53,Curacion Total,10,Aliado
+50,Seraphina,51,Ventisca,10,Area
+51,Aeliana,1,Bola de Fuego,11,Enemigo
+52,Kael,49,Puño de Roca,11,Enemigo
+53,Thorne,21,Aspas de Viento,11,Enemigo
+54,Zephyr,56,Torrente,11,Enemigo
+55,Seraphina,2,Rayo Helado,11,Enemigo
+56,Aeliana,41,Chispas,12,Enemigo
+57,Kael,35,Trampa de Arena,12,Zona
+58,Thorne,4,Rafaga de Viento,12,Enemigos en area
+59,Zephyr,69,Resistencia al Agua,12,Aliado
+60,Seraphina,97,Escarcha,12,Enemigo
+61,Aeliana,1,Bola de Fuego,13,Enemigo
+62,Kael,11,Muro de Piedra,13,Zona
+63,Thorne,89,Mudra del Aire,13,Aliado
+64,Zephyr,47,Escudo de Agua,13,Caster
+65,Seraphina,78,Romper Hielo,13,Enemigo
+66,Aeliana,50,Fogonazo,14,Enemigo
+67,Kael,52,Manipular Tierra,14,Zona
+68,Thorne,93,Barrera de Viento,14,Zona
+69,Zephyr,36,Onda Marina,14,Enemigo
+70,Seraphina,10,Congelacion Total,14,Area
+71,Aeliana,55,Escaldar,15,Enemigo
+72,Kael,66,Crecer Plantas,15,Zona
+73,Thorne,72,Vision Clara,15,Caster
+74,Zephyr,45,Soplo Divino,15,Area
+75,Seraphina,80,Aura de Ralentizacion,15,Area
+76,Aeliana,68,Armadura de Fuego,16,Caster
+77,Kael,81,Invocar Elemental de Tierra,16,Zona
+78,Thorne,20,Teletransporte,16,Caster
+79,Zephyr,79,Purificar Agua,16,Caster
+80,Seraphina,86,Capa de Escarcha,16,Caster
+81,Aeliana,17,Aura de Fuego,17,Caster
+82,Kael,75,Piel de Marmol,17,Aliado
+83,Thorne,12,Vuelo,17,Caster
+84,Zephyr,99,Niebla de Engaño,17,Area
+85,Seraphina,18,Corazon Gelido,17,Enemigo
+86,Aeliana,92,Lluvia de Meteoros,18,Area
+87,Kael,15,Terremoto,18,Area
+88,Thorne,16,Silencio,18,Enemigo
+89,Zephyr,91,Tsunami,18,Area
+90,Seraphina,51,Ventisca,18,Area
+91,Aeliana,37,Meteorito,19,Punto
+92,Kael,30,Invocar Golem,19,Zona
+93,Thorne,85,Resistencia al Viento,19,Aliado
+94,Zephyr,67,Fuente de Mana,19,Area
+95,Seraphina,14,Tormenta de Nieve,19,Area
+96,Aeliana,98,Inmolacion,20,Enemigo
+97,Kael,95,Petrificacion,20,Enemigo
+98,Thorne,74,Tormenta de Rayos,20,Area
+99,Zephyr,76,Agujero Negro de Agua,20,Punto
+100,Seraphina,2,Rayo Helado,20,Enemigo
